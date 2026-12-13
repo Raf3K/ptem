@@ -1,0 +1,1 @@
+export const STATUS_LABEL: Record<string, string> = { pending_payment: 'Menunggu pembayaran', paid: 'Pembayaran berhasil', processing: 'Pesanan diproses', packed: 'Pesanan dikemas', shipped: 'Pesanan dikirim', in_transit: 'Dalam perjalanan', delivered: 'Pesanan diterima', cancelled: 'Pesanan dibatalkan' };
